@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLUEPRINT — 엔지니어링이 만드는 내일</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo"><span class="logo__mark">⌬</span> BLUEPRINT</a>
+      <nav class="nav" id="nav">
+        <a href="#services">서비스</a>
+        <a href="#process">프로세스</a>
+        <a href="#projects">프로젝트</a>
+        <a href="#team">팀</a>
+        <a href="#contact" class="btn btn--sm">상담 요청</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 히어로 -->
+  <section class="hero">
+    <div class="hero__grid"></div>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow mono">// ENGINEERING SOLUTIONS SINCE 2012</p>
+        <h1>설계부터 양산까지,<br /><span class="accent">정밀하게</span> 만듭니다.</h1>
+        <p class="hero__desc">
+          기계·전기·소프트웨어 엔지니어가 한 팀으로 움직입니다.
+          아이디어를 검증 가능한 설계로, 설계를 작동하는 제품으로 바꿉니다.
+        </p>
+        <div class="hero__cta">
+          <a href="#contact" class="btn">프로젝트 시작하기 →</a>
+          <a href="#projects" class="btn btn--ghost">사례 보기</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="terminal">
+          <div class="terminal__bar"><i></i><i></i><i></i><span class="mono">build.log</span></div>
+          <pre class="terminal__body mono" id="terminal"></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 수치 -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat"><strong class="counter" data-target="320">0</strong><span>완료 프로젝트</span></div>
+      <div class="stat"><strong class="counter" data-target="48">0</strong><span>전문 엔지니어</span></div>
+      <div class="stat"><strong class="counter" data-target="99">0</strong><span>납기 준수율 (%)</span></div>
+      <div class="stat"><strong class="counter" data-target="14">0</strong><span>보유 특허</span></div>
+    </div>
+  </section>
+
+  <!-- 서비스 -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="eyebrow mono">01 / SERVICES</p>
+      <h2>우리가 하는 일</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__icon">⚙️</div>
+          <h3>기계 설계</h3>
+          <p>3D CAD 모델링, 구조 해석(FEA), 공차 설계까지. 제조 가능한 설계를 만듭니다.</p>
+          <ul class="tags mono"><li>SolidWorks</li><li>ANSYS</li><li>DFM</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🔌</div>
+          <h3>전기·전자</h3>
+          <p>회로 설계, PCB 아트워크, 펌웨어 개발과 EMC 대응을 한 번에 진행합니다.</p>
+          <ul class="tags mono"><li>Altium</li><li>STM32</li><li>RTOS</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">💻</div>
+          <h3>소프트웨어</h3>
+          <p>임베디드부터 클라우드 대시보드까지, 하드웨어와 맞물리는 소프트웨어를 만듭니다.</p>
+          <ul class="tags mono"><li>C/C++</li><li>Python</li><li>IoT</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🏭</div>
+          <h3>자동화·양산</h3>
+          <p>공정 자동화, 지그·검사 장비 설계, 양산 이관과 품질 관리를 지원합니다.</p>
+          <ul class="tags mono"><li>PLC</li><li>Vision</li><li>QA</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 프로세스 -->
+  <section class="section section--alt" id="process">
+    <div class="container">
+      <p class="eyebrow mono">02 / PROCESS</p>
+      <h2>4단계 엔지니어링 프로세스</h2>
+      <ol class="steps">
+        <li class="step reveal"><span class="step__no mono">01</span><h3>요구사항 분석</h3><p>목표·제약·예산을 정리하고 기술 사양서를 작성합니다.</p></li>
+        <li class="step reveal"><span class="step__no mono">02</span><h3>개념·상세 설계</h3><p>여러 안을 비교 검토한 뒤 최적안을 상세 설계로 발전시킵니다.</p></li>
+        <li class="step reveal"><span class="step__no mono">03</span><h3>시제품·검증</h3><p>프로토타입을 만들고 시험·인증 기준에 맞춰 검증합니다.</p></li>
+        <li class="step reveal"><span class="step__no mono">04</span><h3>양산·지원</h3><p>생산 라인 이관과 사후 유지보수까지 책임집니다.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 프로젝트 -->
+  <section class="section" id="projects">
+    <div class="container">
+      <p class="eyebrow mono">03 / PROJECTS</p>
+      <h2>주요 프로젝트</h2>
+      <div class="filters" id="filters">
+        <button class="filter is-active" data-filter="all">전체</button>
+        <button class="filter" data-filter="mech">기계</button>
+        <button class="filter" data-filter="elec">전기·전자</button>
+        <button class="filter" data-filter="sw">소프트웨어</button>
+      </div>
+      <div class="projects" id="projectList">
+        <article class="project" data-cat="mech">
+          <div class="project__thumb t1"><span class="mono">ROBOT ARM</span></div>
+          <div class="project__body"><h3>6축 협동로봇 감속기</h3><p>경량화 30% · 백래시 1 arcmin 이하</p></div>
+        </article>
+        <article class="project" data-cat="elec">
+          <div class="project__thumb t2"><span class="mono">BMS</span></div>
+          <div class="project__body"><h3>EV 배터리 관리 시스템</h3><p>96셀 밸런싱 · ISO 26262 대응</p></div>
+        </article>
+        <article class="project" data-cat="sw">
+          <div class="project__thumb t3"><span class="mono">SMART FACTORY</span></div>
+          <div class="project__body"><h3>공장 설비 모니터링 플랫폼</h3><p>설비 120대 실시간 수집 · 예지보전</p></div>
+        </article>
+        <article class="project" data-cat="mech">
+          <div class="project__thumb t4"><span class="mono">DRONE</span></div>
+          <div class="project__body"><h3>산업용 드론 프레임</h3><p>탄소복합재 · 페이로드 8kg</p></div>
+        </article>
+        <article class="project" data-cat="elec">
+          <div class="project__thumb t5"><span class="mono">SENSOR</span></div>
+          <div class="project__body"><h3>저전력 무선 센서 노드</h3><p>배터리 수명 5년 · LoRaWAN</p></div>
+        </article>
+        <article class="project" data-cat="sw">
+          <div class="project__thumb t6"><span class="mono">VISION AI</span></div>
+          <div class="project__body"><h3>비전 기반 불량 검사</h3><p>검출률 99.4% · 라인 속도 2배</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 팀 -->
+  <section class="section section--alt" id="team">
+    <div class="container">
+      <p class="eyebrow mono">04 / TEAM</p>
+      <h2>함께하는 엔지니어</h2>
+      <div class="team">
+        <div class="member reveal"><div class="avatar">KM</div><h3>김민준</h3><p class="mono">Lead Mechanical</p></div>
+        <div class="member reveal"><div class="avatar">LS</div><h3>이서연</h3><p class="mono">Hardware Architect</p></div>
+        <div class="member reveal"><div class="avatar">PJ</div><h3>박지호</h3><p class="mono">Embedded SW</p></div>
+        <div class="member reveal"><div class="avatar">CY</div><h3>최유나</h3><p class="mono">Automation PM</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 문의 -->
+  <section class="section contact" id="contact">
+    <div class="container contact__inner">
+      <div>
+        <p class="eyebrow mono">05 / CONTACT</p>
+        <h2>어떤 문제를<br />풀어야 하나요?</h2>
+        <p class="muted">간단한 개요만 남겨 주세요. 담당 엔지니어가 영업일 기준 1일 안에 연락드립니다.</p>
+        <ul class="contact__info mono">
+          <li>✉ hello@blueprint.example</li>
+          <li>☎ 02-000-0000</li>
+          <li>⌖ 서울시 성동구 엔지니어로 12</li>
+        </ul>
+      </div>
+      <form class="form" id="contactForm" novalidate>
+        <label>이름<input type="text" name="name" required placeholder="홍길동" /></label>
+        <label>이메일<input type="email" name="email" required placeholder="you@company.com" /></label>
+        <label>분야
+          <select name="field">
+            <option>기계 설계</option><option>전기·전자</option><option>소프트웨어</option><option>자동화·양산</option>
+          </select>
+        </label>
+        <label>프로젝트 개요<textarea name="message" rows="4" required placeholder="해결하고 싶은 문제를 적어 주세요"></textarea></label>
+        <button type="submit" class="btn btn--full">상담 요청 보내기</button>
+        <p class="form__msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo"><span class="logo__mark">⌬</span> BLUEPRINT</span>
+      <span class="mono muted">© 2026 BLUEPRINT Engineering. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
